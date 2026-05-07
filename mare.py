@@ -17,6 +17,8 @@ plt.title('Maré Senoidal')
 plt.xlabel('Tempo (horas)')
 plt.ylabel('Nível do mar (m)')
 
+plt.plot(t, mare*2)
+
 # Grade
 plt.grid(True)
 
@@ -24,4 +26,4 @@ plt.grid(True)
 plt.savefig('mare_senoidal.png', dpi=300, bbox_inches='tight')
 
 # Mostra o gráfico na tela
-plt.show()
+#plt.show()
